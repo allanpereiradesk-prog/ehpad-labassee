@@ -1,12 +1,12 @@
 {
- "version": "3.9.51",
+ "version": "3.9.52",
  "date": "2026-12-03",
- "taille": 17583865,
+ "taille": 17586518,
  "nouveautes": [
+  "Familles : fiches techniques Unelvent / S&P et Aldes lues correctement (tableaux de dimensions, modèles de la gamme)",
+  "Familles : plus de forme cassée quand le dessin de la doc n'est pas sûr",
+  "Familles : habillage (bandes, cadre, grille) collé sur l'appareil",
   "Familles : la forme et les piquages d'après le dessin coté de la doc technique",
-  "Familles : vraies docs de constructeur mieux lues, vrais paramètres de longueur et de diamètre",
-  "Familles : matière, couleur et fenêtre « Habiller » (bandes, cadre, grille, plaque collés sur l'appareil)",
-  "Nuage de points : nouveau module (E57 et texte, 3D, nettoyage, tuyaux, export)",
-  "Bilan thermique : menuiseries mieux prises en compte"
+  "Nuage de points : nouveau module (E57 et texte, 3D, nettoyage, tuyaux, export)"
  ]
 }
