@@ -1,12 +1,12 @@
 {
- "version": "3.9.50",
- "date": "2026-11-29",
- "taille": 17308639,
+ "version": "3.9.51",
+ "date": "2026-12-03",
+ "taille": 17583865,
  "nouveautes": [
-  "Exercice : recrée pas à pas la famille de CTA double flux dans Revit, avec la photo de ton ruban et le contrôle de chaque étape",
-  "Bilan thermique : onglets Graphiques et Maquette 3D, pointe simultanée d'été, air humide, corrections du calcul",
-  "Bilan thermique : détail réglementaire (Ubat), ponts thermiques selon l'isolant, portes vers les locaux non chauffés",
-  "Maquette 3D : maquette d'exemple à télécharger",
-  "Bilan thermique : générateur sur la charge du bâtiment, terre-plein ISO 13370, volets"
+  "Familles : la forme et les piquages d'après le dessin coté de la doc technique",
+  "Familles : vraies docs de constructeur mieux lues, vrais paramètres de longueur et de diamètre",
+  "Familles : matière, couleur et fenêtre « Habiller » (bandes, cadre, grille, plaque collés sur l'appareil)",
+  "Nuage de points : nouveau module (E57 et texte, 3D, nettoyage, tuyaux, export)",
+  "Bilan thermique : menuiseries mieux prises en compte"
  ]
 }
